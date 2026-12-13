@@ -1,0 +1,8 @@
+PASS rebuild from nothing gives the same database each time
+PASS upgrading from version 1 keeps data, and re-running is safe
+PASS a failing migration rolls back completely
+PASS over-payment and unsafe deletes are rejected
+PASS order_summary gives the right balance
+PASS backup, delete data, restore: identical to the original
+PASS restore works when the database file is lost
+PASS a damaged or missing backup is refused and data is untouched
